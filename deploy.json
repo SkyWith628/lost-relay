@@ -1,0 +1,20 @@
+{
+  "public": {
+    "relay": "https://lost-relay.pages.dev",
+    "desks": {
+      "hanbit-metro": "https://hanbit-metro-lost.pages.dev",
+      "bluebus": "https://bluebus-lost.pages.dev",
+      "daybreak-cafe": "https://daybreak-cafe-lost.pages.dev",
+      "civic-police": "https://civic-police-lost.pages.dev"
+    }
+  },
+  "local": {
+    "relay": "http://localhost:8080",
+    "desks": {
+      "hanbit-metro": "http://127.0.0.1:8101",
+      "bluebus": "http://127.0.0.1:8102",
+      "daybreak-cafe": "http://127.0.0.1:8103",
+      "civic-police": "http://127.0.0.1:8104"
+    }
+  }
+}

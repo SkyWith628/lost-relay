@@ -1,0 +1,839 @@
+{
+ "schema": "lost-relay-desk/v1",
+ "generatedFor": "2026-12-14",
+ "desk": {
+  "id": "civic-police",
+  "name": "Civic Police Lost Property",
+  "kind": "police",
+  "office": "Lost property counter of the station that holds it",
+  "address": "Three district police stations (demo data)",
+  "hours": "Mon-Fri 09:00-18:00",
+  "openDays": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "holdDays": 180,
+  "timezone": "Asia/Seoul",
+  "accent": "#334155",
+  "salt": "faa715b84bd49a2a",
+  "demo": true
+ },
+ "places": [
+  {
+   "id": "gangnam-police",
+   "names": [
+    "Gangnam-gu",
+    "강남구",
+    "Gangnam",
+    "Yeoksam",
+    "Samseong",
+    "Seolleung"
+   ]
+  },
+  {
+   "id": "seocho-police",
+   "names": [
+    "Seocho-gu",
+    "서초구",
+    "Seocho",
+    "Gyodae",
+    "Bangbae"
+   ]
+  },
+  {
+   "id": "mapo-police",
+   "names": [
+    "Mapo-gu",
+    "마포구",
+    "Hongdae",
+    "Hapjeong",
+    "Mangwon"
+   ]
+  }
+ ],
+ "items": [
+  {
+   "id": "c011",
+   "category": "id_card",
+   "label": "blue transit card",
+   "color": "blue",
+   "brand": "",
+   "foundAt": "2026-11-24T17:30:00+09:00",
+   "place": "gangnam-police",
+   "hidden": [
+    "2c0cfb6ed67aa2996582f1f635e81522a4f161d5cf914f9def28800f2d95a716",
+    "dab7cce9c197ed0f6f76792cec86f883fdf3dcfb76273770b6cd945ee9498ad4"
+   ]
+  },
+  {
+   "id": "c053",
+   "category": "bag",
+   "label": "gray Samsonite backpack",
+   "color": "gray",
+   "brand": "Samsonite",
+   "foundAt": "2026-11-25T10:40:00+09:00",
+   "place": "seocho-police",
+   "hidden": [
+    "78bc12dcffe119dc241d9f790d851b7d4645abb4481103f5c595f2f3a75150db",
+    "55f151185c04336f4465717ea8507dab34a1127fa7b7336d5558710043c6afd7"
+   ]
+  },
+  {
+   "id": "c020",
+   "category": "clothing",
+   "label": "khaki TheNorthFace padded jacket",
+   "color": "khaki",
+   "brand": "TheNorthFace",
+   "foundAt": "2026-11-25T22:10:00+09:00",
+   "place": "gangnam-police",
+   "hidden": [
+    "4123983b086e674deec668e165c0d4edfd38aee55c7c9078ffb8971a223495fc",
+    "b2bc0dedfe6b452dc3c7d5f454b53a1b19efd024831a7c7df1fddd9ae2adf590"
+   ]
+  },
+  {
+   "id": "c036",
+   "category": "bag",
+   "label": "navy Samsonite backpack",
+   "color": "navy",
+   "brand": "Samsonite",
+   "foundAt": "2026-11-26T10:20:00+09:00",
+   "place": "mapo-police",
+   "hidden": [
+    "0740f38fb29fe156a92a2e84e82dd9fdd5564e9098c97dc00fbb22d93dd0b73c",
+    "55f151185c04336f4465717ea8507dab34a1127fa7b7336d5558710043c6afd7"
+   ]
+  },
+  {
+   "id": "c018",
+   "category": "clothing",
+   "label": "black TheNorthFace padded jacket",
+   "color": "black",
+   "brand": "TheNorthFace",
+   "foundAt": "2026-11-26T13:20:00+09:00",
+   "place": "gangnam-police",
+   "hidden": [
+    "b2bc0dedfe6b452dc3c7d5f454b53a1b19efd024831a7c7df1fddd9ae2adf590",
+    "ac9284cca62a0968f0c25190f8f31d29bfbff6aa78bdc905955cbd0c383e9b34"
+   ]
+  },
+  {
+   "id": "c027",
+   "category": "umbrella",
+   "label": "navy folding umbrella",
+   "color": "navy",
+   "brand": "",
+   "foundAt": "2026-11-26T22:40:00+09:00",
+   "place": "mapo-police",
+   "hidden": [
+    "e60540e44ff7ec83115187519bcaa3e6e08a4acb2d91a232e108ae2a82d50667",
+    "7d1532c47fe3e6a405fc757122a4f0bb6d97aaa6adb04ee2413f385b18f0b5b6"
+   ]
+  },
+  {
+   "id": "c007",
+   "category": "bag",
+   "label": "gray tote bag",
+   "color": "gray",
+   "brand": "",
+   "foundAt": "2026-11-27T07:40:00+09:00",
+   "place": "seocho-police",
+   "hidden": [
+    "2ee999f9555b546bd5351e999bf677c00f95c07d6fa3380bacf0a7e7091b8faf",
+    "8a41bf9824ae287361c58e31d17d592bc57fb1a14dc02778c09fdf89a22b3b4f"
+   ]
+  },
+  {
+   "id": "c058",
+   "category": "bag",
+   "label": "gray tote bag",
+   "color": "gray",
+   "brand": "",
+   "foundAt": "2026-11-27T09:40:00+09:00",
+   "place": "gangnam-police",
+   "hidden": [
+    "2ee999f9555b546bd5351e999bf677c00f95c07d6fa3380bacf0a7e7091b8faf",
+    "8a41bf9824ae287361c58e31d17d592bc57fb1a14dc02778c09fdf89a22b3b4f"
+   ]
+  },
+  {
+   "id": "c031",
+   "category": "bag",
+   "label": "navy Nike backpack",
+   "color": "navy",
+   "brand": "Nike",
+   "foundAt": "2026-11-27T10:00:00+09:00",
+   "place": "seocho-police",
+   "hidden": [
+    "55f151185c04336f4465717ea8507dab34a1127fa7b7336d5558710043c6afd7",
+    "41a8892472ece4d5915f58dcc4ec2bfcd645d7a8438cc6d507d46c10e4a340e3"
+   ]
+  },
+  {
+   "id": "c013",
+   "category": "electronics",
+   "label": "black Samsung wireless earbuds case",
+   "color": "black",
+   "brand": "Samsung",
+   "foundAt": "2026-11-27T10:30:00+09:00",
+   "place": "mapo-police",
+   "hidden": [
+    "ab5c3d65777be4941fe383fb0ca10bf4014bf6712a19a2b09b1ca97337ff4b8c",
+    "ae2b007600af93766eb6b757d518c17864cea86bcf9c4ec8f06bc0ef697ac9de"
+   ]
+  },
+  {
+   "id": "c043",
+   "category": "umbrella",
+   "label": "yellow folding umbrella",
+   "color": "yellow",
+   "brand": "",
+   "foundAt": "2026-11-27T11:00:00+09:00",
+   "place": "gangnam-police",
+   "hidden": [
+    "e60540e44ff7ec83115187519bcaa3e6e08a4acb2d91a232e108ae2a82d50667",
+    "7d1532c47fe3e6a405fc757122a4f0bb6d97aaa6adb04ee2413f385b18f0b5b6"
+   ]
+  },
+  {
+   "id": "c052",
+   "category": "phone",
+   "label": "white Apple smartphone",
+   "color": "white",
+   "brand": "Apple",
+   "foundAt": "2026-11-27T15:30:00+09:00",
+   "place": "mapo-police",
+   "hidden": [
+    "4bdf993678d6ff11f66dc107a2cf691c58c21f9ab65a8f1ac6959a712ec607af",
+    "dab7cce9c197ed0f6f76792cec86f883fdf3dcfb76273770b6cd945ee9498ad4"
+   ]
+  },
+  {
+   "id": "c016",
+   "category": "keys",
+   "label": "silver key ring",
+   "color": "silver",
+   "brand": "",
+   "foundAt": "2026-11-27T17:00:00+09:00",
+   "place": "mapo-police",
+   "hidden": [
+    "0ccec422e45edbe7a93c1cccfd77bba0c17a660a09883d58255b097a9071ea5f",
+    "d4b4588bc13aa9fc430c638e58894e37ba27c1911ede8af9978bfd8cf488311e"
+   ]
+  },
+  {
+   "id": "c044",
+   "category": "umbrella",
+   "label": "navy Totes folding umbrella",
+   "color": "navy",
+   "brand": "Totes",
+   "foundAt": "2026-11-27T17:40:00+09:00",
+   "place": "seocho-police",
+   "hidden": [
+    "e60540e44ff7ec83115187519bcaa3e6e08a4acb2d91a232e108ae2a82d50667",
+    "365c8d275394cf9c5c5835500fcde9a0d38b60c2ad2190f33ea47a4d2d5a4dfc"
+   ]
+  },
+  {
+   "id": "c022",
+   "category": "id_card",
+   "label": "blue transit card",
+   "color": "blue",
+   "brand": "",
+   "foundAt": "2026-11-28T11:00:00+09:00",
+   "place": "gangnam-police",
+   "hidden": [
+    "99fba33f56c323a9a555cc7686da60a07b9978a357908cd2bf69800c232293e3",
+    "2c0cfb6ed67aa2996582f1f635e81522a4f161d5cf914f9def28800f2d95a716"
+   ]
+  },
+  {
+   "id": "c026",
+   "category": "wallet",
+   "label": "brown MCM wallet",
+   "color": "brown",
+   "brand": "MCM",
+   "foundAt": "2026-11-29T19:00:00+09:00",
+   "place": "gangnam-police",
+   "hidden": [
+    "d095208b985b400dd48973ad4e4c11a3c8ed30ab78971d3f4b20b944113734e7",
+    "83a912326f6688119284ef1ea1682bb25e4c6722d8c2ae7e15f735e27c3aebc9"
+   ]
+  },
+  {
+   "id": "c049",
+   "category": "phone",
+   "label": "black Samsung smartphone",
+   "color": "black",
+   "brand": "Samsung",
+   "foundAt": "2026-11-30T20:00:00+09:00",
+   "place": "mapo-police",
+   "hidden": [
+    "4bdf993678d6ff11f66dc107a2cf691c58c21f9ab65a8f1ac6959a712ec607af",
+    "9fbfe1d6befcba6a9789e5b897a6441e0cd55359be22797095efb95784f97b19"
+   ]
+  },
+  {
+   "id": "c032",
+   "category": "bag",
+   "label": "green tote bag",
+   "color": "green",
+   "brand": "",
+   "foundAt": "2026-11-30T20:20:00+09:00",
+   "place": "mapo-police",
+   "hidden": [
+    "8a41bf9824ae287361c58e31d17d592bc57fb1a14dc02778c09fdf89a22b3b4f",
+    "f92bc5c9d9f1d9e0641c77f8e077c3ec08ca92f7bc3c527593c5e3d5eb916ad0"
+   ]
+  },
+  {
+   "id": "c051",
+   "category": "wallet",
+   "label": "black Hazzys wallet",
+   "color": "black",
+   "brand": "Hazzys",
+   "foundAt": "2026-12-01T19:30:00+09:00",
+   "place": "mapo-police",
+   "hidden": [
+    "d095208b985b400dd48973ad4e4c11a3c8ed30ab78971d3f4b20b944113734e7",
+    "3532cd96a9f3f5e536060c187be2b9b53112e684bbea41429bb6ccac81900f37"
+   ]
+  },
+  {
+   "id": "c001",
+   "category": "keys",
+   "label": "silver key ring",
+   "color": "silver",
+   "brand": "",
+   "foundAt": "2026-12-02T07:10:00+09:00",
+   "place": "gangnam-police",
+   "hidden": [
+    "0ccec422e45edbe7a93c1cccfd77bba0c17a660a09883d58255b097a9071ea5f",
+    "d4b4588bc13aa9fc430c638e58894e37ba27c1911ede8af9978bfd8cf488311e"
+   ]
+  },
+  {
+   "id": "c010",
+   "category": "keys",
+   "label": "silver key ring",
+   "color": "silver",
+   "brand": "",
+   "foundAt": "2026-12-03T12:40:00+09:00",
+   "place": "mapo-police",
+   "hidden": [
+    "0ccec422e45edbe7a93c1cccfd77bba0c17a660a09883d58255b097a9071ea5f",
+    "05ee961eaf1bb732f78aea4c6b6307851a2d2c39ef446faae05c706a16ab4dc1"
+   ]
+  },
+  {
+   "id": "c037",
+   "category": "wallet",
+   "label": "red wallet",
+   "color": "red",
+   "brand": "",
+   "foundAt": "2026-12-03T20:50:00+09:00",
+   "place": "mapo-police",
+   "hidden": [
+    "83a912326f6688119284ef1ea1682bb25e4c6722d8c2ae7e15f735e27c3aebc9",
+    "d095208b985b400dd48973ad4e4c11a3c8ed30ab78971d3f4b20b944113734e7"
+   ]
+  },
+  {
+   "id": "c028",
+   "category": "bag",
+   "label": "gray Eastpak backpack",
+   "color": "gray",
+   "brand": "Eastpak",
+   "foundAt": "2026-12-04T08:00:00+09:00",
+   "place": "gangnam-police",
+   "hidden": [
+    "0740f38fb29fe156a92a2e84e82dd9fdd5564e9098c97dc00fbb22d93dd0b73c",
+    "78bc12dcffe119dc241d9f790d851b7d4645abb4481103f5c595f2f3a75150db"
+   ]
+  },
+  {
+   "id": "c019",
+   "category": "phone",
+   "label": "blue Samsung smartphone",
+   "color": "blue",
+   "brand": "Samsung",
+   "foundAt": "2026-12-04T10:50:00+09:00",
+   "place": "gangnam-police",
+   "hidden": [
+    "4bdf993678d6ff11f66dc107a2cf691c58c21f9ab65a8f1ac6959a712ec607af",
+    "210dfbe905b92d334def0dac409d1052df54d19e685f0c013ca1cedb9887c14c"
+   ]
+  },
+  {
+   "id": "c046",
+   "category": "umbrella",
+   "label": "navy folding umbrella",
+   "color": "navy",
+   "brand": "",
+   "foundAt": "2026-12-04T19:10:00+09:00",
+   "place": "seocho-police",
+   "hidden": [
+    "e60540e44ff7ec83115187519bcaa3e6e08a4acb2d91a232e108ae2a82d50667",
+    "7d1532c47fe3e6a405fc757122a4f0bb6d97aaa6adb04ee2413f385b18f0b5b6"
+   ]
+  },
+  {
+   "id": "c014",
+   "category": "electronics",
+   "label": "white Apple wireless earbuds case",
+   "color": "white",
+   "brand": "Apple",
+   "foundAt": "2026-12-04T20:10:00+09:00",
+   "place": "mapo-police",
+   "hidden": [
+    "dab7cce9c197ed0f6f76792cec86f883fdf3dcfb76273770b6cd945ee9498ad4",
+    "ab5c3d65777be4941fe383fb0ca10bf4014bf6712a19a2b09b1ca97337ff4b8c"
+   ]
+  },
+  {
+   "id": "c050",
+   "category": "bag",
+   "label": "gray Ecoalf tote bag",
+   "color": "gray",
+   "brand": "Ecoalf",
+   "foundAt": "2026-12-04T21:00:00+09:00",
+   "place": "mapo-police",
+   "hidden": [
+    "f92bc5c9d9f1d9e0641c77f8e077c3ec08ca92f7bc3c527593c5e3d5eb916ad0",
+    "395bb9734ab439344a85a8991332395777f4e2b090b7cdd10dee5382077d9a9e"
+   ]
+  },
+  {
+   "id": "c038",
+   "category": "keys",
+   "label": "silver key ring",
+   "color": "silver",
+   "brand": "",
+   "foundAt": "2026-12-05T13:50:00+09:00",
+   "place": "gangnam-police",
+   "hidden": [
+    "d4b4588bc13aa9fc430c638e58894e37ba27c1911ede8af9978bfd8cf488311e",
+    "05ee961eaf1bb732f78aea4c6b6307851a2d2c39ef446faae05c706a16ab4dc1"
+   ]
+  },
+  {
+   "id": "c009",
+   "category": "keys",
+   "label": "silver key ring",
+   "color": "silver",
+   "brand": "",
+   "foundAt": "2026-12-06T10:10:00+09:00",
+   "place": "mapo-police",
+   "hidden": [
+    "d4b4588bc13aa9fc430c638e58894e37ba27c1911ede8af9978bfd8cf488311e",
+    "05ee961eaf1bb732f78aea4c6b6307851a2d2c39ef446faae05c706a16ab4dc1"
+   ]
+  },
+  {
+   "id": "c045",
+   "category": "wallet",
+   "label": "red Hazzys wallet",
+   "color": "red",
+   "brand": "Hazzys",
+   "foundAt": "2026-12-06T10:20:00+09:00",
+   "place": "seocho-police",
+   "hidden": [
+    "83a912326f6688119284ef1ea1682bb25e4c6722d8c2ae7e15f735e27c3aebc9",
+    "9460eae58b2949c7eadc5b3b615b716de4d94ea6543f0ce13aad264097f9d579"
+   ]
+  },
+  {
+   "id": "c023",
+   "category": "wallet",
+   "label": "red Hazzys wallet",
+   "color": "red",
+   "brand": "Hazzys",
+   "foundAt": "2026-12-06T16:00:00+09:00",
+   "place": "seocho-police",
+   "hidden": [
+    "9460eae58b2949c7eadc5b3b615b716de4d94ea6543f0ce13aad264097f9d579",
+    "3532cd96a9f3f5e536060c187be2b9b53112e684bbea41429bb6ccac81900f37"
+   ]
+  },
+  {
+   "id": "c030",
+   "category": "umbrella",
+   "label": "navy folding umbrella",
+   "color": "navy",
+   "brand": "",
+   "foundAt": "2026-12-06T17:40:00+09:00",
+   "place": "seocho-police",
+   "hidden": [
+    "e60540e44ff7ec83115187519bcaa3e6e08a4acb2d91a232e108ae2a82d50667",
+    "7d1532c47fe3e6a405fc757122a4f0bb6d97aaa6adb04ee2413f385b18f0b5b6"
+   ]
+  },
+  {
+   "id": "c035",
+   "category": "id_card",
+   "label": "white transit card",
+   "color": "white",
+   "brand": "",
+   "foundAt": "2026-12-06T20:50:00+09:00",
+   "place": "mapo-police",
+   "hidden": [
+    "2c0cfb6ed67aa2996582f1f635e81522a4f161d5cf914f9def28800f2d95a716",
+    "99fba33f56c323a9a555cc7686da60a07b9978a357908cd2bf69800c232293e3"
+   ]
+  },
+  {
+   "id": "c041",
+   "category": "id_card",
+   "label": "blue transit card",
+   "color": "blue",
+   "brand": "",
+   "foundAt": "2026-12-06T22:00:00+09:00",
+   "place": "seocho-police",
+   "hidden": [
+    "2c0cfb6ed67aa2996582f1f635e81522a4f161d5cf914f9def28800f2d95a716",
+    "99fba33f56c323a9a555cc7686da60a07b9978a357908cd2bf69800c232293e3"
+   ]
+  },
+  {
+   "id": "c025",
+   "category": "clothing",
+   "label": "white TheNorthFace padded jacket",
+   "color": "white",
+   "brand": "TheNorthFace",
+   "foundAt": "2026-12-07T08:20:00+09:00",
+   "place": "seocho-police",
+   "hidden": [
+    "ac9284cca62a0968f0c25190f8f31d29bfbff6aa78bdc905955cbd0c383e9b34",
+    "4123983b086e674deec668e165c0d4edfd38aee55c7c9078ffb8971a223495fc"
+   ]
+  },
+  {
+   "id": "c003",
+   "category": "bag",
+   "label": "gray backpack",
+   "color": "gray",
+   "brand": "",
+   "foundAt": "2026-12-07T09:00:00+09:00",
+   "place": "gangnam-police",
+   "hidden": [
+    "41a8892472ece4d5915f58dcc4ec2bfcd645d7a8438cc6d507d46c10e4a340e3",
+    "0740f38fb29fe156a92a2e84e82dd9fdd5564e9098c97dc00fbb22d93dd0b73c"
+   ]
+  },
+  {
+   "id": "c002",
+   "category": "clothing",
+   "label": "white padded jacket",
+   "color": "white",
+   "brand": "",
+   "foundAt": "2026-12-07T11:10:00+09:00",
+   "place": "gangnam-police",
+   "hidden": [
+    "4123983b086e674deec668e165c0d4edfd38aee55c7c9078ffb8971a223495fc",
+    "e22d9785908df84fc355e60194f210f520112ae8160f991a8e66591bd1e2289c"
+   ]
+  },
+  {
+   "id": "c034",
+   "category": "phone",
+   "label": "black Samsung smartphone",
+   "color": "black",
+   "brand": "Samsung",
+   "foundAt": "2026-12-07T16:10:00+09:00",
+   "place": "gangnam-police",
+   "hidden": [
+    "dab7cce9c197ed0f6f76792cec86f883fdf3dcfb76273770b6cd945ee9498ad4",
+    "9fbfe1d6befcba6a9789e5b897a6441e0cd55359be22797095efb95784f97b19"
+   ]
+  },
+  {
+   "id": "c047",
+   "category": "id_card",
+   "label": "blue transit card",
+   "color": "blue",
+   "brand": "",
+   "foundAt": "2026-12-07T18:30:00+09:00",
+   "place": "gangnam-police",
+   "hidden": [
+    "2c0cfb6ed67aa2996582f1f635e81522a4f161d5cf914f9def28800f2d95a716",
+    "99fba33f56c323a9a555cc7686da60a07b9978a357908cd2bf69800c232293e3"
+   ]
+  },
+  {
+   "id": "c039",
+   "category": "bag",
+   "label": "green tote bag",
+   "color": "green",
+   "brand": "",
+   "foundAt": "2026-12-08T08:40:00+09:00",
+   "place": "mapo-police",
+   "hidden": [
+    "395bb9734ab439344a85a8991332395777f4e2b090b7cdd10dee5382077d9a9e",
+    "f92bc5c9d9f1d9e0641c77f8e077c3ec08ca92f7bc3c527593c5e3d5eb916ad0"
+   ]
+  },
+  {
+   "id": "c015",
+   "category": "clothing",
+   "label": "black Uniqlo padded jacket",
+   "color": "black",
+   "brand": "Uniqlo",
+   "foundAt": "2026-12-08T10:20:00+09:00",
+   "place": "mapo-police",
+   "hidden": [
+    "4123983b086e674deec668e165c0d4edfd38aee55c7c9078ffb8971a223495fc",
+    "e22d9785908df84fc355e60194f210f520112ae8160f991a8e66591bd1e2289c"
+   ]
+  },
+  {
+   "id": "c029",
+   "category": "wallet",
+   "label": "black wallet",
+   "color": "black",
+   "brand": "",
+   "foundAt": "2026-12-08T10:30:00+09:00",
+   "place": "mapo-police",
+   "hidden": [
+    "83a912326f6688119284ef1ea1682bb25e4c6722d8c2ae7e15f735e27c3aebc9",
+    "d095208b985b400dd48973ad4e4c11a3c8ed30ab78971d3f4b20b944113734e7"
+   ]
+  },
+  {
+   "id": "c004",
+   "category": "phone",
+   "label": "blue Samsung smartphone",
+   "color": "blue",
+   "brand": "Samsung",
+   "foundAt": "2026-12-08T11:30:00+09:00",
+   "place": "mapo-police",
+   "hidden": [
+    "4bdf993678d6ff11f66dc107a2cf691c58c21f9ab65a8f1ac6959a712ec607af",
+    "210dfbe905b92d334def0dac409d1052df54d19e685f0c013ca1cedb9887c14c"
+   ]
+  },
+  {
+   "id": "c005",
+   "category": "clothing",
+   "label": "black Uniqlo padded jacket",
+   "color": "black",
+   "brand": "Uniqlo",
+   "foundAt": "2026-12-08T17:00:00+09:00",
+   "place": "gangnam-police",
+   "hidden": [
+    "e22d9785908df84fc355e60194f210f520112ae8160f991a8e66591bd1e2289c",
+    "b2bc0dedfe6b452dc3c7d5f454b53a1b19efd024831a7c7df1fddd9ae2adf590"
+   ]
+  },
+  {
+   "id": "c042",
+   "category": "bag",
+   "label": "gray backpack",
+   "color": "gray",
+   "brand": "",
+   "foundAt": "2026-12-08T18:50:00+09:00",
+   "place": "mapo-police",
+   "hidden": [
+    "64f2aecebdd1892469fb7bc5448a9e2719544f81488a16d9bbebfaced6b70bb8",
+    "78bc12dcffe119dc241d9f790d851b7d4645abb4481103f5c595f2f3a75150db"
+   ]
+  },
+  {
+   "id": "c059",
+   "category": "electronics",
+   "label": "black Apple wireless earbuds case",
+   "color": "black",
+   "brand": "Apple",
+   "foundAt": "2026-12-08T19:30:00+09:00",
+   "place": "gangnam-police",
+   "hidden": [
+    "ae2b007600af93766eb6b757d518c17864cea86bcf9c4ec8f06bc0ef697ac9de",
+    "ab5c3d65777be4941fe383fb0ca10bf4014bf6712a19a2b09b1ca97337ff4b8c"
+   ]
+  },
+  {
+   "id": "c006",
+   "category": "keys",
+   "label": "silver key ring",
+   "color": "silver",
+   "brand": "",
+   "foundAt": "2026-12-09T11:50:00+09:00",
+   "place": "gangnam-police",
+   "hidden": [
+    "05ee961eaf1bb732f78aea4c6b6307851a2d2c39ef446faae05c706a16ab4dc1",
+    "d4b4588bc13aa9fc430c638e58894e37ba27c1911ede8af9978bfd8cf488311e"
+   ]
+  },
+  {
+   "id": "c055",
+   "category": "bag",
+   "label": "green Ecoalf tote bag",
+   "color": "green",
+   "brand": "Ecoalf",
+   "foundAt": "2026-12-09T19:40:00+09:00",
+   "place": "gangnam-police",
+   "hidden": [
+    "395bb9734ab439344a85a8991332395777f4e2b090b7cdd10dee5382077d9a9e",
+    "2ee999f9555b546bd5351e999bf677c00f95c07d6fa3380bacf0a7e7091b8faf"
+   ]
+  },
+  {
+   "id": "c060",
+   "category": "wallet",
+   "label": "red wallet",
+   "color": "red",
+   "brand": "",
+   "foundAt": "2026-12-11T13:50:00+09:00",
+   "place": "gangnam-police",
+   "hidden": [
+    "c175c820f87624ea218225ddfbe2219994f55bc7faa405534bab3ce1e42bdfbd",
+    "9460eae58b2949c7eadc5b3b615b716de4d94ea6543f0ce13aad264097f9d579"
+   ]
+  },
+  {
+   "id": "c056",
+   "category": "clothing",
+   "label": "khaki Uniqlo padded jacket",
+   "color": "khaki",
+   "brand": "Uniqlo",
+   "foundAt": "2026-12-11T15:50:00+09:00",
+   "place": "mapo-police",
+   "hidden": [
+    "b2bc0dedfe6b452dc3c7d5f454b53a1b19efd024831a7c7df1fddd9ae2adf590",
+    "4123983b086e674deec668e165c0d4edfd38aee55c7c9078ffb8971a223495fc"
+   ]
+  },
+  {
+   "id": "c024",
+   "category": "id_card",
+   "label": "blue transit card",
+   "color": "blue",
+   "brand": "",
+   "foundAt": "2026-12-11T18:10:00+09:00",
+   "place": "mapo-police",
+   "hidden": [
+    "dab7cce9c197ed0f6f76792cec86f883fdf3dcfb76273770b6cd945ee9498ad4",
+    "2c0cfb6ed67aa2996582f1f635e81522a4f161d5cf914f9def28800f2d95a716"
+   ]
+  },
+  {
+   "id": "c021",
+   "category": "bag",
+   "label": "green Ecoalf tote bag",
+   "color": "green",
+   "brand": "Ecoalf",
+   "foundAt": "2026-12-11T20:50:00+09:00",
+   "place": "seocho-police",
+   "hidden": [
+    "2ee999f9555b546bd5351e999bf677c00f95c07d6fa3380bacf0a7e7091b8faf",
+    "8a41bf9824ae287361c58e31d17d592bc57fb1a14dc02778c09fdf89a22b3b4f"
+   ]
+  },
+  {
+   "id": "c008",
+   "category": "bag",
+   "label": "navy Nike backpack",
+   "color": "navy",
+   "brand": "Nike",
+   "foundAt": "2026-12-12T09:20:00+09:00",
+   "place": "seocho-police",
+   "hidden": [
+    "55f151185c04336f4465717ea8507dab34a1127fa7b7336d5558710043c6afd7",
+    "64f2aecebdd1892469fb7bc5448a9e2719544f81488a16d9bbebfaced6b70bb8"
+   ]
+  },
+  {
+   "id": "c017",
+   "category": "umbrella",
+   "label": "clear Totes folding umbrella",
+   "color": "clear",
+   "brand": "Totes",
+   "foundAt": "2026-12-12T11:40:00+09:00",
+   "place": "seocho-police",
+   "hidden": [
+    "7d1532c47fe3e6a405fc757122a4f0bb6d97aaa6adb04ee2413f385b18f0b5b6",
+    "e60540e44ff7ec83115187519bcaa3e6e08a4acb2d91a232e108ae2a82d50667"
+   ]
+  },
+  {
+   "id": "c054",
+   "category": "keys",
+   "label": "silver key ring",
+   "color": "silver",
+   "brand": "",
+   "foundAt": "2026-12-12T16:50:00+09:00",
+   "place": "mapo-police",
+   "hidden": [
+    "0ccec422e45edbe7a93c1cccfd77bba0c17a660a09883d58255b097a9071ea5f",
+    "05ee961eaf1bb732f78aea4c6b6307851a2d2c39ef446faae05c706a16ab4dc1"
+   ]
+  },
+  {
+   "id": "c057",
+   "category": "bag",
+   "label": "ivory Ecoalf tote bag",
+   "color": "ivory",
+   "brand": "Ecoalf",
+   "foundAt": "2026-12-13T12:20:00+09:00",
+   "place": "mapo-police",
+   "hidden": [
+    "2ee999f9555b546bd5351e999bf677c00f95c07d6fa3380bacf0a7e7091b8faf",
+    "395bb9734ab439344a85a8991332395777f4e2b090b7cdd10dee5382077d9a9e"
+   ]
+  },
+  {
+   "id": "c048",
+   "category": "wallet",
+   "label": "brown Hazzys wallet",
+   "color": "brown",
+   "brand": "Hazzys",
+   "foundAt": "2026-12-13T16:40:00+09:00",
+   "place": "seocho-police",
+   "hidden": [
+    "d095208b985b400dd48973ad4e4c11a3c8ed30ab78971d3f4b20b944113734e7",
+    "c175c820f87624ea218225ddfbe2219994f55bc7faa405534bab3ce1e42bdfbd"
+   ]
+  },
+  {
+   "id": "c012",
+   "category": "phone",
+   "label": "white Samsung smartphone",
+   "color": "white",
+   "brand": "Samsung",
+   "foundAt": "2026-12-13T20:20:00+09:00",
+   "place": "mapo-police",
+   "hidden": [
+    "9fbfe1d6befcba6a9789e5b897a6441e0cd55359be22797095efb95784f97b19",
+    "4bdf993678d6ff11f66dc107a2cf691c58c21f9ab65a8f1ac6959a712ec607af"
+   ]
+  },
+  {
+   "id": "c033",
+   "category": "electronics",
+   "label": "white Apple wireless earbuds case",
+   "color": "white",
+   "brand": "Apple",
+   "foundAt": "2026-12-14T11:50:00+09:00",
+   "place": "mapo-police",
+   "hidden": [
+    "ab5c3d65777be4941fe383fb0ca10bf4014bf6712a19a2b09b1ca97337ff4b8c",
+    "ae2b007600af93766eb6b757d518c17864cea86bcf9c4ec8f06bc0ef697ac9de"
+   ]
+  },
+  {
+   "id": "c040",
+   "category": "phone",
+   "label": "blue Samsung smartphone",
+   "color": "blue",
+   "brand": "Samsung",
+   "foundAt": "2026-12-14T14:30:00+09:00",
+   "place": "gangnam-police",
+   "hidden": [
+    "4bdf993678d6ff11f66dc107a2cf691c58c21f9ab65a8f1ac6959a712ec607af",
+    "9fbfe1d6befcba6a9789e5b897a6441e0cd55359be22797095efb95784f97b19"
+   ]
+  }
+ ]
+}

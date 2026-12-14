@@ -1,0 +1,36 @@
+:root {
+  --desk-accent: #0f766e;
+  --ink: #1f2933;
+  --muted: #52606d;
+  --line: #d9e2ec;
+  --bg: #f7f9fb;
+  --ns-primary: var(--desk-accent);
+  --ns-accent: var(--desk-accent);
+  font-family: system-ui, -apple-system, "Segoe UI", "Noto Sans KR", sans-serif;
+  color: var(--ink);
+  background: var(--bg);
+}
+body { margin: 0; }
+.site-header { display: flex; flex-wrap: wrap; gap: .75rem; align-items: baseline; padding: 1rem 1.25rem; background: var(--desk-accent); color: #fff; }
+.site-header a { color: #fff; }
+.brand { font-weight: 700; font-size: 1.15rem; }
+.tag { opacity: .9; font-size: .9rem; }
+main { max-width: 960px; margin: 0 auto; padding: 1rem 1.25rem 3rem; }
+.hero h1 { font-size: 1.6rem; margin: 1rem 0 .5rem; }
+.demo-note { color: var(--muted); font-size: .9rem; }
+.panel, .assistant { background: #fff; border: 1px solid var(--line); border-radius: 12px; padding: 1rem 1.25rem; margin: 1rem 0; }
+.search-form { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: .75rem; align-items: end; }
+.search-form label { display: grid; gap: .25rem; font-size: .9rem; color: var(--muted); }
+input, select, button { font: inherit; padding: .5rem .6rem; border-radius: 8px; border: 1px solid var(--line); }
+button { background: var(--desk-accent); color: #fff; border: 0; cursor: pointer; font-weight: 600; }
+button.secondary { background: #fff; color: var(--ink); border: 1px solid var(--line); }
+#search-result p { margin: .5rem 0; padding: .5rem .75rem; background: var(--bg); border-left: 4px solid var(--desk-accent); border-radius: 4px; }
+.hint, .assistant-note { color: var(--muted); font-size: .85rem; }
+table { width: 100%; border-collapse: collapse; font-size: .92rem; }
+th, td { text-align: left; padding: .45rem .5rem; border-bottom: 1px solid var(--line); }
+footer { max-width: 960px; margin: 0 auto; padding: 0 1.25rem 2rem; color: var(--muted); font-size: .85rem; }
+.write-window { max-width: 560px; margin: 0 auto; padding: 1rem 1.25rem; }
+.write-window .field { display: grid; gap: .3rem; margin: .6rem 0; }
+.write-window fieldset { border: 0; padding: 0; margin: 0; }
+.write-window .actions { display: flex; gap: .5rem; margin-top: 1rem; }
+.field-error { color: #b91c1c; font-size: .88rem; margin: .2rem 0 0; }

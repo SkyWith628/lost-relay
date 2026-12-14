@@ -1,0 +1,375 @@
+{
+ "schema": "lost-relay-desk/v1",
+ "generatedFor": "2026-12-14",
+ "desk": {
+  "id": "daybreak-cafe",
+  "name": "Daybreak Coffee Lost & Found",
+  "kind": "cafe",
+  "office": "Counter of the branch where it was found",
+  "address": "Four Daybreak Coffee branches (fictional chain)",
+  "hours": "Every day 08:00-22:00",
+  "openDays": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "holdDays": 14,
+  "timezone": "Asia/Seoul",
+  "accent": "#b45309",
+  "salt": "dfd9ba756e290ef3",
+  "demo": true
+ },
+ "places": [
+  {
+   "id": "cafe-gangnam",
+   "names": [
+    "Gangnam branch",
+    "강남점",
+    "Gangnam"
+   ]
+  },
+  {
+   "id": "cafe-hongdae",
+   "names": [
+    "Hongdae branch",
+    "홍대점",
+    "Hongdae",
+    "홍대"
+   ]
+  },
+  {
+   "id": "cafe-sinchon",
+   "names": [
+    "Sinchon branch",
+    "신촌점",
+    "Sinchon"
+   ]
+  },
+  {
+   "id": "cafe-yeoksam",
+   "names": [
+    "Yeoksam branch",
+    "역삼점",
+    "Yeoksam"
+   ]
+  }
+ ],
+ "items": [
+  {
+   "id": "d014",
+   "category": "id_card",
+   "label": "white transit card",
+   "color": "white",
+   "brand": "",
+   "foundAt": "2026-12-01T10:30:00+09:00",
+   "place": "cafe-gangnam",
+   "hidden": [
+    "3f4252d6cc2f448c903654d7e9f721ab9e3cb8dfb9657ae42ca342c5e8c3e839",
+    "9089567cbd5fcf8c3c2d7d435c3d04157c06e3fd07e5934c9a8861a3c6422aee"
+   ]
+  },
+  {
+   "id": "d013",
+   "category": "keys",
+   "label": "silver key ring",
+   "color": "silver",
+   "brand": "",
+   "foundAt": "2026-12-01T12:00:00+09:00",
+   "place": "cafe-gangnam",
+   "hidden": [
+    "6ade82ea8813e956c80152cec528e92d7b7ca3f767079e755f89311f052a4433",
+    "8dac7d02f9c8013d2dedd2f039b8673a935a419b17c8f481108e62368c591571"
+   ]
+  },
+  {
+   "id": "d008",
+   "category": "phone",
+   "label": "blue Apple smartphone",
+   "color": "blue",
+   "brand": "Apple",
+   "foundAt": "2026-12-01T12:20:00+09:00",
+   "place": "cafe-sinchon",
+   "hidden": [
+    "b7bb857989d900f94434cf6dfe071933fa0f445b4ff17ad75708534f2b5d7a3e",
+    "d91386d515d99e47cf488d0f663ba8125deca6833011a0b44e8c6df5fcc706d7"
+   ]
+  },
+  {
+   "id": "d010",
+   "category": "id_card",
+   "label": "white transit card",
+   "color": "white",
+   "brand": "",
+   "foundAt": "2026-12-03T08:30:00+09:00",
+   "place": "cafe-yeoksam",
+   "hidden": [
+    "3f4252d6cc2f448c903654d7e9f721ab9e3cb8dfb9657ae42ca342c5e8c3e839",
+    "9089567cbd5fcf8c3c2d7d435c3d04157c06e3fd07e5934c9a8861a3c6422aee"
+   ]
+  },
+  {
+   "id": "d006",
+   "category": "id_card",
+   "label": "blue transit card",
+   "color": "blue",
+   "brand": "",
+   "foundAt": "2026-12-04T16:30:00+09:00",
+   "place": "cafe-hongdae",
+   "hidden": [
+    "3f4252d6cc2f448c903654d7e9f721ab9e3cb8dfb9657ae42ca342c5e8c3e839",
+    "6184dbfab464922ae73282863b158dc062bb49333daba00008dbffbfdbc8ef3a"
+   ]
+  },
+  {
+   "id": "d005",
+   "category": "bag",
+   "label": "green tote bag",
+   "color": "green",
+   "brand": "",
+   "foundAt": "2026-12-04T21:40:00+09:00",
+   "place": "cafe-yeoksam",
+   "hidden": [
+    "6f6aaa237102836022274f582bfcff37caacff9616d9ecec3f728b6606c6a6c8",
+    "55e8d392ab3df67081a523bf85b82b5c8a10c90f6bd56658c0f707d2d7b957c0"
+   ]
+  },
+  {
+   "id": "d017",
+   "category": "keys",
+   "label": "silver key ring",
+   "color": "silver",
+   "brand": "",
+   "foundAt": "2026-12-06T08:20:00+09:00",
+   "place": "cafe-gangnam",
+   "hidden": [
+    "0cc6e6fc5358ed89df3ca44b8feee158bde3fa11c647efac03e223616f74d07a",
+    "6ade82ea8813e956c80152cec528e92d7b7ca3f767079e755f89311f052a4433"
+   ]
+  },
+  {
+   "id": "d002",
+   "category": "bag",
+   "label": "beige backpack",
+   "color": "beige",
+   "brand": "",
+   "foundAt": "2026-12-06T09:30:00+09:00",
+   "place": "cafe-hongdae",
+   "hidden": [
+    "61bc7969189d01b0d30b575a72b1749208888a4d920413030a4bcfff597e9404",
+    "65a69686063a75fe0eaa5de596b3c94ea19da81daf814215aec4a7b50add88ce"
+   ]
+  },
+  {
+   "id": "d007",
+   "category": "wallet",
+   "label": "red wallet",
+   "color": "red",
+   "brand": "",
+   "foundAt": "2026-12-06T11:20:00+09:00",
+   "place": "cafe-hongdae",
+   "hidden": [
+    "715b79645e79093ad9c22b1822f9327139b164fc92f3a4c00f38d7c2af49c40b",
+    "38903f0a4fdf98f88308cf7ac437139ef4e151690a2d47aeba70691cad5242ea"
+   ]
+  },
+  {
+   "id": "d011",
+   "category": "electronics",
+   "label": "white Apple wireless earbuds case",
+   "color": "white",
+   "brand": "Apple",
+   "foundAt": "2026-12-06T14:10:00+09:00",
+   "place": "cafe-yeoksam",
+   "hidden": [
+    "6184dbfab464922ae73282863b158dc062bb49333daba00008dbffbfdbc8ef3a",
+    "e734733715e6ca7d3b2b2388e5d1dcbab73a529f992e3f65bcde93d01150cbd6"
+   ]
+  },
+  {
+   "id": "d019",
+   "category": "electronics",
+   "label": "white Apple wireless earbuds case",
+   "color": "white",
+   "brand": "Apple",
+   "foundAt": "2026-12-07T08:00:00+09:00",
+   "place": "cafe-hongdae",
+   "hidden": [
+    "6184dbfab464922ae73282863b158dc062bb49333daba00008dbffbfdbc8ef3a",
+    "d10995d49f7dc03989f0dda41ab18603f3870bb6b2bb3569449116e8f6b71713"
+   ]
+  },
+  {
+   "id": "d003",
+   "category": "id_card",
+   "label": "blue transit card",
+   "color": "blue",
+   "brand": "",
+   "foundAt": "2026-12-07T10:40:00+09:00",
+   "place": "cafe-yeoksam",
+   "hidden": [
+    "9089567cbd5fcf8c3c2d7d435c3d04157c06e3fd07e5934c9a8861a3c6422aee",
+    "3f4252d6cc2f448c903654d7e9f721ab9e3cb8dfb9657ae42ca342c5e8c3e839"
+   ]
+  },
+  {
+   "id": "d018",
+   "category": "keys",
+   "label": "silver key ring",
+   "color": "silver",
+   "brand": "",
+   "foundAt": "2026-12-07T11:40:00+09:00",
+   "place": "cafe-sinchon",
+   "hidden": [
+    "8dac7d02f9c8013d2dedd2f039b8673a935a419b17c8f481108e62368c591571",
+    "356c86d55e8abed8798c9a28a8543f74a07b8f213a3c52b829441bc5763a6394"
+   ]
+  },
+  {
+   "id": "d015",
+   "category": "electronics",
+   "label": "white Samsung wireless earbuds case",
+   "color": "white",
+   "brand": "Samsung",
+   "foundAt": "2026-12-07T18:10:00+09:00",
+   "place": "cafe-yeoksam",
+   "hidden": [
+    "e734733715e6ca7d3b2b2388e5d1dcbab73a529f992e3f65bcde93d01150cbd6",
+    "d10995d49f7dc03989f0dda41ab18603f3870bb6b2bb3569449116e8f6b71713"
+   ]
+  },
+  {
+   "id": "d024",
+   "category": "clothing",
+   "label": "khaki Uniqlo padded jacket",
+   "color": "khaki",
+   "brand": "Uniqlo",
+   "foundAt": "2026-12-07T21:10:00+09:00",
+   "place": "cafe-gangnam",
+   "hidden": [
+    "704fe824fbf2fd671e57355573e023199e705dda6b22b8bae87f091bd2453b06",
+    "a85005279a0267eb9e1f94e06f15fdaf4232cff8c823e560c1ceda748e41c150"
+   ]
+  },
+  {
+   "id": "d022",
+   "category": "clothing",
+   "label": "white TheNorthFace padded jacket",
+   "color": "white",
+   "brand": "TheNorthFace",
+   "foundAt": "2026-12-07T22:20:00+09:00",
+   "place": "cafe-yeoksam",
+   "hidden": [
+    "704fe824fbf2fd671e57355573e023199e705dda6b22b8bae87f091bd2453b06",
+    "d76e18b9485a3ce4438bc0b249412d91147eb3d94f7f599b4c8563c51bec3e5e"
+   ]
+  },
+  {
+   "id": "d001",
+   "category": "electronics",
+   "label": "black Apple wireless earbuds case",
+   "color": "black",
+   "brand": "Apple",
+   "foundAt": "2026-12-08T12:20:00+09:00",
+   "place": "cafe-hongdae",
+   "hidden": [
+    "e734733715e6ca7d3b2b2388e5d1dcbab73a529f992e3f65bcde93d01150cbd6",
+    "d10995d49f7dc03989f0dda41ab18603f3870bb6b2bb3569449116e8f6b71713"
+   ]
+  },
+  {
+   "id": "d012",
+   "category": "electronics",
+   "label": "black Samsung wireless earbuds case",
+   "color": "black",
+   "brand": "Samsung",
+   "foundAt": "2026-12-08T12:20:00+09:00",
+   "place": "cafe-sinchon",
+   "hidden": [
+    "e734733715e6ca7d3b2b2388e5d1dcbab73a529f992e3f65bcde93d01150cbd6",
+    "6184dbfab464922ae73282863b158dc062bb49333daba00008dbffbfdbc8ef3a"
+   ]
+  },
+  {
+   "id": "d009",
+   "category": "wallet",
+   "label": "brown wallet",
+   "color": "brown",
+   "brand": "",
+   "foundAt": "2026-12-08T22:20:00+09:00",
+   "place": "cafe-gangnam",
+   "hidden": [
+    "6206f898e3c98f6b31a545ef413f664c191b4452d2e5940f546a1d1caabad7af",
+    "38903f0a4fdf98f88308cf7ac437139ef4e151690a2d47aeba70691cad5242ea"
+   ]
+  },
+  {
+   "id": "d016",
+   "category": "wallet",
+   "label": "red wallet",
+   "color": "red",
+   "brand": "",
+   "foundAt": "2026-12-09T12:30:00+09:00",
+   "place": "cafe-sinchon",
+   "hidden": [
+    "715b79645e79093ad9c22b1822f9327139b164fc92f3a4c00f38d7c2af49c40b",
+    "994063f86695c481bdb022f3c83318c9a738e230efed6d8493e28f529d8d4a0e"
+   ]
+  },
+  {
+   "id": "d023",
+   "category": "wallet",
+   "label": "brown Hazzys wallet",
+   "color": "brown",
+   "brand": "Hazzys",
+   "foundAt": "2026-12-11T13:40:00+09:00",
+   "place": "cafe-yeoksam",
+   "hidden": [
+    "38903f0a4fdf98f88308cf7ac437139ef4e151690a2d47aeba70691cad5242ea",
+    "6206f898e3c98f6b31a545ef413f664c191b4452d2e5940f546a1d1caabad7af"
+   ]
+  },
+  {
+   "id": "d020",
+   "category": "electronics",
+   "label": "white Samsung wireless earbuds case",
+   "color": "white",
+   "brand": "Samsung",
+   "foundAt": "2026-12-12T18:20:00+09:00",
+   "place": "cafe-yeoksam",
+   "hidden": [
+    "d10995d49f7dc03989f0dda41ab18603f3870bb6b2bb3569449116e8f6b71713",
+    "e734733715e6ca7d3b2b2388e5d1dcbab73a529f992e3f65bcde93d01150cbd6"
+   ]
+  },
+  {
+   "id": "d004",
+   "category": "umbrella",
+   "label": "navy Totes folding umbrella",
+   "color": "navy",
+   "brand": "Totes",
+   "foundAt": "2026-12-13T17:10:00+09:00",
+   "place": "cafe-sinchon",
+   "hidden": [
+    "97ec77b3c1f72021e4207eeb4f1d23f1c851fbc5b6d456da996466ade9e0b63a",
+    "811b849a5813940a23534ac0f00f6801c55596e16dbccb3ac97730dc8aa93010"
+   ]
+  },
+  {
+   "id": "d021",
+   "category": "umbrella",
+   "label": "black Totes folding umbrella",
+   "color": "black",
+   "brand": "Totes",
+   "foundAt": "2026-12-14T18:30:00+09:00",
+   "place": "cafe-hongdae",
+   "hidden": [
+    "97ec77b3c1f72021e4207eeb4f1d23f1c851fbc5b6d456da996466ade9e0b63a",
+    "d948d3d1a9c541117b883b4afda4b8bc9ed2c6dd5d485b7dd30cc27b029cee26"
+   ]
+  }
+ ]
+}

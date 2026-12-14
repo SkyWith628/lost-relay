@@ -1,0 +1,502 @@
+{
+ "schema": "lost-relay-desk/v1",
+ "generatedFor": "2026-12-14",
+ "desk": {
+  "id": "bluebus",
+  "name": "Bluebus Lost & Found",
+  "kind": "bus",
+  "office": "Bluebus garage office, Sinsa",
+  "address": "Bluebus Route 140/740 garage (fictional operator)",
+  "hours": "Mon-Sat 09:00-18:00",
+  "openDays": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "holdDays": 7,
+  "timezone": "Asia/Seoul",
+  "accent": "#1d4ed8",
+  "salt": "65a9c368c38b0278",
+  "demo": true
+ },
+ "places": [
+  {
+   "id": "gangnam-stn-bus",
+   "names": [
+    "Gangnam Station bus stop",
+    "강남역 버스정류장",
+    "Gangnam"
+   ],
+   "route": "route-140",
+   "neighbors": [
+    "nonhyeon"
+   ]
+  },
+  {
+   "id": "nonhyeon",
+   "names": [
+    "Nonhyeon",
+    "논현"
+   ],
+   "route": "route-140",
+   "neighbors": [
+    "gangnam-stn-bus",
+    "sinsa"
+   ]
+  },
+  {
+   "id": "sinsa",
+   "names": [
+    "Sinsa",
+    "신사"
+   ],
+   "route": "route-140",
+   "neighbors": [
+    "nonhyeon",
+    "apgujeong"
+   ]
+  },
+  {
+   "id": "apgujeong",
+   "names": [
+    "Apgujeong",
+    "압구정"
+   ],
+   "route": "route-140",
+   "neighbors": [
+    "sinsa",
+    "hannam"
+   ]
+  },
+  {
+   "id": "hannam",
+   "names": [
+    "Hannam",
+    "한남"
+   ],
+   "route": "route-140",
+   "neighbors": [
+    "apgujeong",
+    "itaewon"
+   ]
+  },
+  {
+   "id": "itaewon",
+   "names": [
+    "Itaewon",
+    "이태원"
+   ],
+   "route": "route-140",
+   "neighbors": [
+    "hannam",
+    "seoul-stn-bus"
+   ]
+  },
+  {
+   "id": "seoul-stn-bus",
+   "names": [
+    "Seoul Station",
+    "서울역"
+   ],
+   "route": "route-140",
+   "neighbors": [
+    "itaewon"
+   ]
+  }
+ ],
+ "items": [
+  {
+   "id": "b017",
+   "category": "bag",
+   "label": "green tote bag",
+   "color": "green",
+   "brand": "",
+   "foundAt": "2026-12-08T08:50:00+09:00",
+   "place": "seoul-stn-bus",
+   "hidden": [
+    "b368719a1e2b194c71c423bd9c6617d79c611825a511ce85abfd6f5c66b94ccf",
+    "ba4edc9d749526c9dc43348a91cc277427ff10084bfccf58d0929ed36a2e54c9"
+   ]
+  },
+  {
+   "id": "b015",
+   "category": "electronics",
+   "label": "black Apple wireless earbuds case",
+   "color": "black",
+   "brand": "Apple",
+   "foundAt": "2026-12-08T15:00:00+09:00",
+   "place": "itaewon",
+   "hidden": [
+    "8784064f04abdf397f03aa6e26c5967685aac12378ac5530c83b09d1143da56a",
+    "66484f5095f8a62a112172fb4b52273cc4bba946273206efa4924e11541d8837"
+   ]
+  },
+  {
+   "id": "b018",
+   "category": "bag",
+   "label": "gray Nike backpack",
+   "color": "gray",
+   "brand": "Nike",
+   "foundAt": "2026-12-08T22:50:00+09:00",
+   "place": "itaewon",
+   "hidden": [
+    "ac7c8ce85497f8f1853b23a2c0d808eee6e3f9582d75f2b02eafa8773d438685",
+    "a9ba07012533ce7e995bb00dd3bdcc7ce33b769bc584ad7bc929002bf8b017f7"
+   ]
+  },
+  {
+   "id": "b002",
+   "category": "id_card",
+   "label": "blue transit card",
+   "color": "blue",
+   "brand": "",
+   "foundAt": "2026-12-09T11:40:00+09:00",
+   "place": "itaewon",
+   "hidden": [
+    "8784064f04abdf397f03aa6e26c5967685aac12378ac5530c83b09d1143da56a",
+    "3c0f33717399da02799eb48ad71d250c111abb21c44bbfa73802fcb0e0c73ddc"
+   ]
+  },
+  {
+   "id": "b022",
+   "category": "bag",
+   "label": "gray Samsonite backpack",
+   "color": "gray",
+   "brand": "Samsonite",
+   "foundAt": "2026-12-09T19:20:00+09:00",
+   "place": "seoul-stn-bus",
+   "hidden": [
+    "ac7c8ce85497f8f1853b23a2c0d808eee6e3f9582d75f2b02eafa8773d438685",
+    "89869acf0976c263bc72fc6df971ba747433dc886a8f3e7bf8459be6c9457db0"
+   ]
+  },
+  {
+   "id": "b025",
+   "category": "umbrella",
+   "label": "navy Totes folding umbrella",
+   "color": "navy",
+   "brand": "Totes",
+   "foundAt": "2026-12-09T19:30:00+09:00",
+   "place": "nonhyeon",
+   "hidden": [
+    "ebb013fe271ff55fd75b1929b5d6ad4b8bbe01b41de275129a91e21a6f8c020b",
+    "1cebca0a9554c04a5b82e727486aded05494f30d1f1012468514bc036093c5f6"
+   ]
+  },
+  {
+   "id": "b007",
+   "category": "wallet",
+   "label": "red MCM wallet",
+   "color": "red",
+   "brand": "MCM",
+   "foundAt": "2026-12-09T21:40:00+09:00",
+   "place": "hannam",
+   "hidden": [
+    "93cc27f044f6a4b166230c94986b52538ae26f564d637eaabccdaf194fa2c42e",
+    "f243a393a6525978313ba09e476fac46fcd1383419af497dac46e3881ad00d64"
+   ]
+  },
+  {
+   "id": "b009",
+   "category": "bag",
+   "label": "ivory tote bag",
+   "color": "ivory",
+   "brand": "",
+   "foundAt": "2026-12-11T10:30:00+09:00",
+   "place": "apgujeong",
+   "hidden": [
+    "5347bac7fad9e8746f6968ee0a0b2c611a904a3c2dcb2ff0a455f7e627863f23",
+    "b368719a1e2b194c71c423bd9c6617d79c611825a511ce85abfd6f5c66b94ccf"
+   ]
+  },
+  {
+   "id": "b012",
+   "category": "umbrella",
+   "label": "black folding umbrella",
+   "color": "black",
+   "brand": "",
+   "foundAt": "2026-12-11T10:30:00+09:00",
+   "place": "sinsa",
+   "hidden": [
+    "e351d395130224c1f389ad43932634035d21d9ac4ef9af9a6b49ad578102062c",
+    "ebb013fe271ff55fd75b1929b5d6ad4b8bbe01b41de275129a91e21a6f8c020b"
+   ]
+  },
+  {
+   "id": "b021",
+   "category": "keys",
+   "label": "silver key ring",
+   "color": "silver",
+   "brand": "",
+   "foundAt": "2026-12-11T11:20:00+09:00",
+   "place": "sinsa",
+   "hidden": [
+    "f25fc4a1bb097bd589fe43b3c68df8a2a192413f3c42f6f9f0ba434df7048224",
+    "a5f2b450c027d0f140957aa880a47e925ea6438826e2faf173bb0d4668a92d19"
+   ]
+  },
+  {
+   "id": "b014",
+   "category": "bag",
+   "label": "gray Ecoalf tote bag",
+   "color": "gray",
+   "brand": "Ecoalf",
+   "foundAt": "2026-12-11T12:40:00+09:00",
+   "place": "sinsa",
+   "hidden": [
+    "b9eb1e5e832be47ecb0c7f5c0d83c5a49da80be673b1791310f4457d2b2dbd22",
+    "ba4edc9d749526c9dc43348a91cc277427ff10084bfccf58d0929ed36a2e54c9"
+   ]
+  },
+  {
+   "id": "b027",
+   "category": "bag",
+   "label": "navy backpack",
+   "color": "navy",
+   "brand": "",
+   "foundAt": "2026-12-11T17:10:00+09:00",
+   "place": "sinsa",
+   "hidden": [
+    "89869acf0976c263bc72fc6df971ba747433dc886a8f3e7bf8459be6c9457db0",
+    "ac7c8ce85497f8f1853b23a2c0d808eee6e3f9582d75f2b02eafa8773d438685"
+   ]
+  },
+  {
+   "id": "b006",
+   "category": "umbrella",
+   "label": "yellow folding umbrella",
+   "color": "yellow",
+   "brand": "",
+   "foundAt": "2026-12-11T17:40:00+09:00",
+   "place": "sinsa",
+   "hidden": [
+    "1cebca0a9554c04a5b82e727486aded05494f30d1f1012468514bc036093c5f6",
+    "e351d395130224c1f389ad43932634035d21d9ac4ef9af9a6b49ad578102062c"
+   ]
+  },
+  {
+   "id": "b011",
+   "category": "bag",
+   "label": "gray Eastpak backpack",
+   "color": "gray",
+   "brand": "Eastpak",
+   "foundAt": "2026-12-11T18:40:00+09:00",
+   "place": "gangnam-stn-bus",
+   "hidden": [
+    "ac7c8ce85497f8f1853b23a2c0d808eee6e3f9582d75f2b02eafa8773d438685",
+    "89869acf0976c263bc72fc6df971ba747433dc886a8f3e7bf8459be6c9457db0"
+   ]
+  },
+  {
+   "id": "b029",
+   "category": "bag",
+   "label": "green tote bag",
+   "color": "green",
+   "brand": "",
+   "foundAt": "2026-12-11T22:00:00+09:00",
+   "place": "hannam",
+   "hidden": [
+    "ba4edc9d749526c9dc43348a91cc277427ff10084bfccf58d0929ed36a2e54c9",
+    "5347bac7fad9e8746f6968ee0a0b2c611a904a3c2dcb2ff0a455f7e627863f23"
+   ]
+  },
+  {
+   "id": "b001",
+   "category": "umbrella",
+   "label": "black folding umbrella",
+   "color": "black",
+   "brand": "",
+   "foundAt": "2026-12-12T13:20:00+09:00",
+   "place": "gangnam-stn-bus",
+   "hidden": [
+    "e351d395130224c1f389ad43932634035d21d9ac4ef9af9a6b49ad578102062c",
+    "1cebca0a9554c04a5b82e727486aded05494f30d1f1012468514bc036093c5f6"
+   ]
+  },
+  {
+   "id": "b026",
+   "category": "clothing",
+   "label": "black padded jacket",
+   "color": "black",
+   "brand": "",
+   "foundAt": "2026-12-12T13:50:00+09:00",
+   "place": "gangnam-stn-bus",
+   "hidden": [
+    "e4ad80551b2bbcd39499bd13dc02713c3622c9cff123c6f68cae012aee09ad75",
+    "f32b532e3db40f60d3c2abf00c8b55a2ccaecc793e3f769629681cc9f624529d"
+   ]
+  },
+  {
+   "id": "b024",
+   "category": "umbrella",
+   "label": "navy Totes folding umbrella",
+   "color": "navy",
+   "brand": "Totes",
+   "foundAt": "2026-12-12T14:20:00+09:00",
+   "place": "sinsa",
+   "hidden": [
+    "1cebca0a9554c04a5b82e727486aded05494f30d1f1012468514bc036093c5f6",
+    "e351d395130224c1f389ad43932634035d21d9ac4ef9af9a6b49ad578102062c"
+   ]
+  },
+  {
+   "id": "b010",
+   "category": "umbrella",
+   "label": "navy folding umbrella",
+   "color": "navy",
+   "brand": "",
+   "foundAt": "2026-12-13T09:30:00+09:00",
+   "place": "itaewon",
+   "hidden": [
+    "ebb013fe271ff55fd75b1929b5d6ad4b8bbe01b41de275129a91e21a6f8c020b",
+    "e351d395130224c1f389ad43932634035d21d9ac4ef9af9a6b49ad578102062c"
+   ]
+  },
+  {
+   "id": "b016",
+   "category": "electronics",
+   "label": "black Apple wireless earbuds case",
+   "color": "black",
+   "brand": "Apple",
+   "foundAt": "2026-12-13T14:40:00+09:00",
+   "place": "seoul-stn-bus",
+   "hidden": [
+    "727385a59aa1dfd0e17aa4caeb639c6fbbca8fb5dcac3222a3b7c85dd8ff55bb",
+    "8784064f04abdf397f03aa6e26c5967685aac12378ac5530c83b09d1143da56a"
+   ]
+  },
+  {
+   "id": "b020",
+   "category": "phone",
+   "label": "black Samsung smartphone",
+   "color": "black",
+   "brand": "Samsung",
+   "foundAt": "2026-12-13T21:00:00+09:00",
+   "place": "hannam",
+   "hidden": [
+    "32f824bc88b31e29bd05d9650952c5e642c0bee3004535950daef9876b652085",
+    "8784064f04abdf397f03aa6e26c5967685aac12378ac5530c83b09d1143da56a"
+   ]
+  },
+  {
+   "id": "b030",
+   "category": "id_card",
+   "label": "blue transit card",
+   "color": "blue",
+   "brand": "",
+   "foundAt": "2026-12-13T21:20:00+09:00",
+   "place": "sinsa",
+   "hidden": [
+    "3c0f33717399da02799eb48ad71d250c111abb21c44bbfa73802fcb0e0c73ddc",
+    "eb51006e543a56bd4c6717ad3773b5de76356822c31538a1d0d744f15f711430"
+   ]
+  },
+  {
+   "id": "b028",
+   "category": "bag",
+   "label": "ivory tote bag",
+   "color": "ivory",
+   "brand": "",
+   "foundAt": "2026-12-13T22:10:00+09:00",
+   "place": "itaewon",
+   "hidden": [
+    "5347bac7fad9e8746f6968ee0a0b2c611a904a3c2dcb2ff0a455f7e627863f23",
+    "ba4edc9d749526c9dc43348a91cc277427ff10084bfccf58d0929ed36a2e54c9"
+   ]
+  },
+  {
+   "id": "b019",
+   "category": "wallet",
+   "label": "red Hazzys wallet",
+   "color": "red",
+   "brand": "Hazzys",
+   "foundAt": "2026-12-14T08:30:00+09:00",
+   "place": "nonhyeon",
+   "hidden": [
+    "5f0a4740e1d225247fedc3efc10411c52fbf6c407575bc1fdbcf710740fceac2",
+    "93cc27f044f6a4b166230c94986b52538ae26f564d637eaabccdaf194fa2c42e"
+   ]
+  },
+  {
+   "id": "b013",
+   "category": "electronics",
+   "label": "black Apple wireless earbuds case",
+   "color": "black",
+   "brand": "Apple",
+   "foundAt": "2026-12-14T10:10:00+09:00",
+   "place": "gangnam-stn-bus",
+   "hidden": [
+    "8784064f04abdf397f03aa6e26c5967685aac12378ac5530c83b09d1143da56a",
+    "727385a59aa1dfd0e17aa4caeb639c6fbbca8fb5dcac3222a3b7c85dd8ff55bb"
+   ]
+  },
+  {
+   "id": "b003",
+   "category": "bag",
+   "label": "ivory tote bag",
+   "color": "ivory",
+   "brand": "",
+   "foundAt": "2026-12-14T11:50:00+09:00",
+   "place": "seoul-stn-bus",
+   "hidden": [
+    "b368719a1e2b194c71c423bd9c6617d79c611825a511ce85abfd6f5c66b94ccf",
+    "5347bac7fad9e8746f6968ee0a0b2c611a904a3c2dcb2ff0a455f7e627863f23"
+   ]
+  },
+  {
+   "id": "b005",
+   "category": "electronics",
+   "label": "black Apple wireless earbuds case",
+   "color": "black",
+   "brand": "Apple",
+   "foundAt": "2026-12-14T12:10:00+09:00",
+   "place": "apgujeong",
+   "hidden": [
+    "66484f5095f8a62a112172fb4b52273cc4bba946273206efa4924e11541d8837",
+    "8784064f04abdf397f03aa6e26c5967685aac12378ac5530c83b09d1143da56a"
+   ]
+  },
+  {
+   "id": "b004",
+   "category": "umbrella",
+   "label": "clear Totes folding umbrella",
+   "color": "clear",
+   "brand": "Totes",
+   "foundAt": "2026-12-14T13:20:00+09:00",
+   "place": "apgujeong",
+   "hidden": [
+    "ebb013fe271ff55fd75b1929b5d6ad4b8bbe01b41de275129a91e21a6f8c020b",
+    "1cebca0a9554c04a5b82e727486aded05494f30d1f1012468514bc036093c5f6"
+   ]
+  },
+  {
+   "id": "b008",
+   "category": "bag",
+   "label": "gray Eastpak backpack",
+   "color": "gray",
+   "brand": "Eastpak",
+   "foundAt": "2026-12-14T17:10:00+09:00",
+   "place": "seoul-stn-bus",
+   "hidden": [
+    "a9ba07012533ce7e995bb00dd3bdcc7ce33b769bc584ad7bc929002bf8b017f7",
+    "7fbdac729bac899e11a3a960202cd82fc325b41b9100f28e96de7023d612c8f5"
+   ]
+  },
+  {
+   "id": "b023",
+   "category": "phone",
+   "label": "white Samsung smartphone",
+   "color": "white",
+   "brand": "Samsung",
+   "foundAt": "2026-12-14T21:30:00+09:00",
+   "place": "hannam",
+   "hidden": [
+    "8784064f04abdf397f03aa6e26c5967685aac12378ac5530c83b09d1143da56a",
+    "9a24d60e1bf832b3845f10be04a561bd273c0b1d50974f5d09183532f16d06b3"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{DESK_NAME}}</title>
+  <meta name="description" content="{{DESK_NAME}}: found items handed in here, and an assistant that checks whether one is yours.">
+  <link rel="icon" href="favicon.svg">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="assistant.css">
+  <link rel="agent-manifest" href="agent-manifest.json">
+  <script type="module" src="js/desk-page.js"></script>
+  <script type="module" src="site.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <span class="brand" data-desk="name">{{DESK_NAME}}</span>
+    <span class="tag">Lost &amp; found desk · part of <a href="{{RELAY_URL}}">Lost Relay</a></span>
+  </header>
+  <main>
+    <section class="hero">
+      <h1>Lost something? Check what was handed in here.</h1>
+      <p>Collect at <strong data-desk="collectAt"></strong>. Open <span data-desk="hours"></span>. We keep items for <span data-desk="keepsItemsForDays"></span> days.</p>
+      <p class="demo-note">{{DEMO_NOTE}}</p>
+    </section>
+
+    <section class="panel" aria-labelledby="search-heading">
+      <h2 id="search-heading">Search this desk</h2>
+      <form id="search-form" class="search-form">
+        <label>What <select id="search-category" name="category" required></select></label>
+        <label>Day you lost it <input name="lostDate" type="date" required></label>
+        <label>Color <input name="color" placeholder="black"></label>
+        <label>Where <input name="place" placeholder="Gangnam"></label>
+        <label>Words <input name="keywords" placeholder="backpack"></label>
+        <button type="submit">Search</button>
+      </form>
+      <div id="search-result" role="status"></div>
+      <p class="hint">Results show only what the board below shows. To collect, you answer a question about the item in this desk's own window and bring photo ID.</p>
+    </section>
+
+    <section id="assistant" class="assistant" aria-labelledby="assistant-heading">
+      <h2 id="assistant-heading">Ask the desk</h2>
+      <p>Describe what you lost in your own words, in any language. The desk's clerk checks the records for you.</p>
+      <p class="assistant-note">Your messages and this desk's data go to the AI provider you choose in the settings below. Never type what was inside the item here: the desk asks for that only in its own window when you collect.</p>
+      <p id="assistant-status" role="status">Connecting the assistant… If this message stays, the assistant could not load. You can still use the search above.</p>
+      <div id="agent-app">
+        <div data-ns-slot="header"></div>
+        <div class="assistant-panels">
+          <div data-ns-slot="chat"></div>
+          <div data-ns-slot="agents"></div>
+        </div>
+        <div data-ns-slot="settings"></div>
+      </div>
+    </section>
+
+    <section class="panel" aria-labelledby="board-heading">
+      <h2 id="board-heading">Recently handed in</h2>
+      <table id="board">
+        <thead><tr><th>Found</th><th>Kind</th><th>Item</th><th>Where</th></tr></thead>
+        <tbody></tbody>
+      </table>
+    </section>
+  </main>
+  <footer>
+    <p>This desk publishes its agent network at <a href="lost_desk.network.json">lost_desk.network.json</a>. Any agentic website can ask it, after its visitor agrees. Built with the <a href="{{KIT_URL}}">Lost Relay Desk Kit</a>.</p>
+  </footer>
+</body>
+</html>
