@@ -4,6 +4,8 @@
 [build]
   command = "cd ../.. && node scripts/netlify_build.mjs"
   publish = "public"
+  # Always build: Netlify otherwise skips builds with no change under the base directory.
+  ignore = "exit 1"
 
 [build.environment]
   NODE_VERSION = "22"
