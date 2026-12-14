@@ -88,3 +88,18 @@ test("a backpack of another color is never ranked above the right color", () => 
     assert.match(match.label, /black/);
   }
 });
+
+test("demo dates move to today, real desks stay put", () => {
+  const data = {
+    generatedFor: "2026-12-14",
+    desk: { demo: true },
+    items: [{ id: "m900", foundAt: "2026-12-13T19:40:00+09:00" }],
+  };
+  const jan8 = Date.parse("2027-01-08T10:00:00+09:00");
+  const live = DeskCore.liveDates(data, jan8);
+  assert.equal(live.items[0].foundAt, "2027-01-07T19:40:00+09:00");
+  assert.equal(live.generatedFor, "2027-01-08");
+  assert.equal(data.items[0].foundAt, "2026-12-13T19:40:00+09:00");
+  assert.equal(DeskCore.liveDates({ ...data, desk: { demo: false } }, jan8).items[0].foundAt, "2026-12-13T19:40:00+09:00");
+  assert.equal(DeskCore.liveDates(data, Date.parse("2026-12-14T08:00:00+09:00")), data);
+});

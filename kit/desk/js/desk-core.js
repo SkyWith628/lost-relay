@@ -47,6 +47,37 @@ const PLACE_NOISE = /\b(station|stn|stop|line|exit|near|around|bus|subway|metro)
 
 export class DeskCore {
   /**
+   * Move a demo desk's found dates forward to today, keeping their distance from the day
+   * the data was generated for. A real desk (demo false) is returned unchanged.
+   *
+   * Without this the demo goes stale: items pass their holding date a week after the
+   * data was made, and "yesterday evening" no longer matches the scripted backpack.
+   *
+   * :param data: The desk data as generated, with generatedFor (YYYY-MM-DD, desk time).
+   * :param now: The current time in milliseconds.
+   * :return: The desk data with each item's foundAt moved by whole days.
+   */
+  static liveDates(data, now = Date.now()) {
+    if (!data.desk?.demo || !/^\d{4}-\d{2}-\d{2}$/.test(data.generatedFor ?? "")) {
+      return data;
+    }
+    const today = new Date(now + 9 * 3600 * 1000).toISOString().slice(0, 10);
+    const days = Math.round((Date.parse(today) - Date.parse(data.generatedFor)) / 86400000);
+    if (days <= 0) {
+      return data;
+    }
+    const shift = (stamp) => {
+      const moved = new Date(Date.parse(stamp) + days * 86400000 + 9 * 3600 * 1000).toISOString().slice(0, 19);
+      return `${moved}+09:00`;
+    };
+    return {
+      ...data,
+      generatedFor: today,
+      items: data.items.map((item) => ({ ...item, foundAt: shift(item.foundAt) })),
+    };
+  }
+
+  /**
    * Lower-case a word and drop punctuation and spaces, for comparing tokens.
    *
    * :param text: Any text.
