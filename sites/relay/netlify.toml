@@ -1,7 +1,8 @@
-# Netlify site "relay". In Netlify, set this site's base directory to sites/relay.
-# The build runs from the repository root and copies dist/relay here as the publish folder.
+# The one Netlify site (base directory sites/relay). main publishes Lost Relay; each desk
+# branch (hanbit-metro, bluebus, daybreak-cafe, civic-police) publishes that desk as a
+# branch deploy on its own origin. See scripts/netlify_build.mjs.
 [build]
-  command = "cd ../.. && node scripts/build_desks.mjs && node scripts/build_relay.mjs && rm -rf sites/relay/public && cp -r dist/relay sites/relay/public"
+  command = "cd ../.. && node scripts/netlify_build.mjs"
   publish = "public"
 
 [build.environment]

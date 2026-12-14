@@ -39,11 +39,15 @@ Open http://localhost:8080, add your own model key in the chat panel, and descri
 
 ## Deploy
 
-Five Netlify sites from this one repository, each on its own origin (origins in
-`deploy.json` under `public`). For each site, import the repository in Netlify and set the
-base directory to `sites/<id>` (`relay`, `hanbit-metro`, `bluebus`, `daybreak-cafe`,
-`civic-police`). Each `sites/<id>/netlify.toml` builds everything and publishes that site's
-folder.
+One Netlify site (base directory `sites/relay`) serves all five origins. `main` is Lost
+Relay at https://lost-relay.netlify.app. Each desk has a branch of the same name
+(`hanbit-metro`, `bluebus`, `daybreak-cafe`, `civic-police`) whose branch deploy is that
+desk at `https://<desk>--lost-relay.netlify.app`, a separate origin. Branch deploys must be
+on for those branches. After a change, push `main` to every branch:
+
+```bash
+for b in main hanbit-metro bluebus daybreak-cafe civic-police; do git push origin main:$b; done
+```
 
 ## Linked sites
 
