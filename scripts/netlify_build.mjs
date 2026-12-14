@@ -1,10 +1,12 @@
 // Netlify build entry. One Netlify site serves five origins: the main branch is
 // Lost Relay (lost-relay.netlify.app) and each desk branch is a branch deploy on its
-// own origin (<desk>--lost-relay.netlify.app). Netlify sets BRANCH.
+// own origin (<desk>--lost-relay.netlify.app). A desk branch is main plus one commit that
+// adds a SITE file naming the desk: Netlify reuses a build when two branches point at the
+// same commit, so BRANCH alone is not enough. See scripts/push_sites.sh.
 //
 // Usage (from the repository root): node scripts/netlify_build.mjs [site]
 import { execFileSync } from "node:child_process";
-import { cpSync, readFileSync, rmSync } from "node:fs";
+import { cpSync, existsSync, readFileSync, rmSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 
@@ -28,7 +30,9 @@ export function siteFor(arg, branch) {
 }
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
-  const site = siteFor(process.argv[2], process.env.BRANCH);
+  const siteFile = join(ROOT, "SITE");
+  const fromFile = existsSync(siteFile) ? readFileSync(siteFile, "utf8").trim() : "";
+  const site = siteFor(process.argv[2] || fromFile, process.env.BRANCH);
   execFileSync("node", ["scripts/build_desks.mjs"], { cwd: ROOT, stdio: "inherit" });
   execFileSync("node", ["scripts/build_relay.mjs"], { cwd: ROOT, stdio: "inherit" });
   const out = join(ROOT, "sites", "relay", "public");

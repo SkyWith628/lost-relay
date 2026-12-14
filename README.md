@@ -42,12 +42,9 @@ Open http://localhost:8080, add your own model key in the chat panel, and descri
 One Netlify site (base directory `sites/relay`) serves all five origins. `main` is Lost
 Relay at https://lost-relay.netlify.app. Each desk has a branch of the same name
 (`hanbit-metro`, `bluebus`, `daybreak-cafe`, `civic-police`) whose branch deploy is that
-desk at `https://<desk>--lost-relay.netlify.app`, a separate origin. Branch deploys must be
-on for those branches. After a change, push `main` to every branch:
-
-```bash
-for b in main hanbit-metro bluebus daybreak-cafe civic-police; do git push origin main:$b; done
-```
+desk at `https://<desk>--lost-relay.netlify.app`, a separate origin. A desk branch is
+`main` plus a `SITE` file naming the desk. Branch deploys must be on. After a change on
+`main`, run `scripts/push_sites.sh`.
 
 ## Linked sites
 
