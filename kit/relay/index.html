@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lost Relay: find a lost item across lost-and-found desks</title>
+  <meta name="description" content="Describe what you lost once. Your assistant asks each lost-and-found desk's own agent, after you agree, and none of them hands over its records.">
+  <link rel="icon" href="favicon.svg">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="assistant.css">
+  <link rel="agent-manifest" href="agent-manifest.json">
+  <script type="module" src="js/relay-page.js"></script>
+  <script type="module" src="site.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <span class="brand">Lost Relay</span>
+    <span class="tag">Lost-and-found, across desks that keep their own records</span>
+  </header>
+  <main>
+    <section class="hero">
+      <h1>Lost something on the way? Say it once.</h1>
+      <p>Lost items end up at whichever desk found them: the subway, the bus company, a café, the police. Each keeps its own list. Lost Relay's assistant asks each desk's own assistant for you, after you agree, and none of them hands over its records. Only "likely here", "maybe" or "not here" comes back.</p>
+    </section>
+
+    <section class="panel" aria-labelledby="report-heading">
+      <h2 id="report-heading">Your report</h2>
+      <div id="report-chips" class="chips"></div>
+    </section>
+
+    <section class="panel" aria-labelledby="desks-heading">
+      <h2 id="desks-heading">Desks</h2>
+      <div id="desk-grid" class="desk-grid"></div>
+    </section>
+
+    <section id="assistant" class="assistant" aria-labelledby="assistant-heading">
+      <h2 id="assistant-heading">Tell the assistant what you lost</h2>
+      <p>What it was, roughly when, and where. Any language. You approve each desk before it is asked.</p>
+      <p class="assistant-note">Your messages go to the AI provider you choose in the settings below, and each desk you approve gets a one-line search, never your name or contact details. To collect, you answer the desk's question in the desk's own window.</p>
+      <p id="assistant-status" role="status">Connecting the assistant… If this message stays, the assistant could not load. You can still open each desk's page from the cards above.</p>
+      <div id="agent-app">
+        <div data-ns-slot="header"></div>
+        <div class="assistant-panels">
+          <div data-ns-slot="chat"></div>
+          <div data-ns-slot="agents"></div>
+        </div>
+        <div data-ns-slot="settings"></div>
+      </div>
+    </section>
+
+    <section class="panel" aria-labelledby="kit-heading">
+      <h2 id="kit-heading">Run a desk</h2>
+      <p>A café, a school or a library can open its own desk with the <a href="{{KIT_URL}}">Lost Relay Desk Kit</a>: one data file, a static host, and any agentic website can ask it, after its visitor agrees. The desks here are demos with generated data.</p>
+    </section>
+  </main>
+  <footer>
+    <p>Open agentic website: <a href="agent-manifest.json">agent-manifest.json</a> · <a href="lost_relay.network.json">lost_relay.network.json</a> · <a href="https://github.com/SkyWith628/lost-relay">source</a></p>
+  </footer>
+</body>
+</html>

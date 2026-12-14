@@ -15,21 +15,40 @@ Work in progress.
 
 | Path | What |
 | --- | --- |
+| `kit/relay/` | **Lost Relay**, the seeker's site. Its assistant turns your words into a report and asks each desk's agent as a linked site. |
 | `kit/desk/` | **Desk Kit**: a lost-and-found desk as an open agentic website. One `desk.json` per desk. |
 | `desks/<id>/desk.json` | The four demo desks' data (generated, fictional operators on real Seoul place names) |
 | `scripts/generate_demo_desks.py` | Generates the demo desks' data; hidden owner details are salted SHA-256 hashes |
 | `scripts/build_desks.mjs` | Builds each desk into `dist/<id>/` and its agent network |
+| `scripts/build_relay.mjs` | Builds Lost Relay into `dist/relay/`, with the four desks as linked sites (origins from `deploy.json`) |
 | `vendor/agentify-website/` | Runtime and build scripts from [cognizant-ai-labs/agentic-web](https://github.com/cognizant-ai-labs/agentic-web) (Apache-2.0), unchanged |
-| `tests/` | Node tests for matching and owner checks |
+| `tests/` | Node tests for matching, owner checks and the relay page |
 
 ## Run it
 
 ```bash
 python3 scripts/generate_demo_desks.py --anchor 2026-12-14
 node scripts/build_desks.mjs --local
-node vendor/agentify-website/scripts/serve_site.mjs dist/hanbit-metro --port 8101
+node scripts/build_relay.mjs --local
+node vendor/agentify-website/scripts/serve_site.mjs dist/relay --port 8080
+node vendor/agentify-website/scripts/serve_site.mjs dist/hanbit-metro --port 8101   # 8102-8104 for the others
 node --test "tests/*.test.mjs"
 ```
+
+Open http://localhost:8080, add your own model key in the chat panel, and describe what you lost.
+
+## Linked sites
+
+Lost Relay calls each desk's agent network at its own origin. Reads (`desk_info`,
+`search_found`) are shared with any site; the pickup request (`request_pickup`) is a write
+that only Lost Relay's origin may open, and it opens in the desk's own window.
+
+| Desk | Network |
+| --- | --- |
+| Hanbit Metro (subway) | `hanbit_metro_desk` |
+| Bluebus (bus) | `bluebus_desk` |
+| Daybreak Café | `daybreak_cafe_desk` |
+| Civic Police | `civic_police_desk` |
 
 ## Limits (so far)
 

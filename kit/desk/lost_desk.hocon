@@ -1,5 +1,5 @@
 # Lost-and-found desk assistant, built from the Lost Relay Desk Kit. Source of truth for
-# lost_desk.network.json. scripts/build_desks.mjs fills {{DESK_NAME}} per desk and builds.
+# <desk>_desk.network.json. scripts/build_desks.mjs fills {{DESK_NAME}} per desk and builds.
 {
     "metadata": {
         "description": "Ask this lost-and-found desk whether it holds an item you lost, and where to collect it.",

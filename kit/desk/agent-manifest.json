@@ -2,9 +2,9 @@
   "brand": "{{DESK_NAME}} assistant",
   "networks": [
     {
-      "name": "lost_desk",
+      "name": "{{NETWORK}}",
       "front_man": "desk_clerk",
-      "hocon": "./lost_desk.network.json",
+      "hocon": "./{{NETWORK}}.network.json",
       "description": "Ask whether this desk holds an item you lost, and where to collect it.",
       "tags": [
         "agentified-website",
@@ -32,7 +32,7 @@
   },
   "agent_mcp": {
     "protocol": "nsdeploy-agent-mcp/v1",
-    "network": "lost_desk",
+    "network": "{{NETWORK}}",
     "front_man": "desk_clerk",
     "available": false,
     "reason": "This is a static bundle; a public MCP facade requires an application host."
@@ -44,13 +44,13 @@
     "protocol": "nsdeploy-link/v1",
     "exports": [
       {
-        "network": "lost_desk",
+        "network": "{{NETWORK}}",
         "front_man": "desk_clerk",
         "aliases": [
-          "lost_desk",
+          "{{NETWORK}}",
           "desk_clerk"
         ],
-        "url": "lost_desk"
+        "url": "{{NETWORK}}"
       }
     ],
     "imports": [],

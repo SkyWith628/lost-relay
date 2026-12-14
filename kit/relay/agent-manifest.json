@@ -1,0 +1,78 @@
+{
+  "brand": "Lost Relay",
+  "networks": [
+    {
+      "name": "lost_relay",
+      "front_man": "relay_guide",
+      "hocon": "./lost_relay.network.json",
+      "description": "Tell me what you lost, once. I ask each lost-and-found desk after you agree.",
+      "tags": [
+        "agentified-website",
+        "lost-and-found"
+      ],
+      "sample_queries": [
+        "I left a black backpack on subway Line 2 near Gangnam yesterday around 7 pm.",
+        "어제 저녁 7시쯤 2호선 강남역 근처에서 검은 백팩을 잃어버렸어요.",
+        "Hold the backpack at the metro desk for me, I can go on Tuesday.",
+        "Can you deliver my wallet to my house?"
+      ]
+    }
+  ],
+  "llm_router": {
+    "base_url": "https://api.otari.ai/api/v1",
+    "mock": false,
+    "byok_router": "https://api.otari.ai/api/v1"
+  },
+  "allowed_peers": {{ALLOWED_PEERS}},
+  "peer_policy": {
+    "mode": "closed",
+    "deny_origins": [],
+    "note": "Lost Relay calls the lost-and-found desks in allowed_peers, each only after the visitor agrees on a consent card."
+  },
+  "agent_mcp": {
+    "protocol": "nsdeploy-agent-mcp/v1",
+    "network": "lost_relay",
+    "front_man": "relay_guide",
+    "available": false,
+    "reason": "This is a static bundle; a public MCP facade requires an application host."
+  },
+  "theme": {
+    "primary": "#4338ca"
+  },
+  "linking": {
+    "protocol": "nsdeploy-link/v1",
+    "exports": [
+      {
+        "network": "lost_relay",
+        "front_man": "relay_guide",
+        "aliases": [
+          "lost_relay",
+          "relay_guide"
+        ],
+        "url": "lost_relay"
+      }
+    ],
+    "imports": [],
+    "link_updates": {
+      "mode": "browser-local"
+    }
+  },
+  "deployment": {
+    "mode": "static",
+    "self_contained_runtime": true,
+    "browser_mock": false,
+    "direct_byok": true,
+    "direct_mcp_requires_cors": true,
+    "public_mcp_facade": false
+  },
+  "actions": {
+    "version": 1,
+    "module": "./site-actions.js",
+    "bridge": "./bridge/action-bridge.html",
+    "agentTools": [
+      "list_desks",
+      "set_report",
+      "record_desk_answer"
+    ]
+  }
+}

@@ -3,7 +3,7 @@
 //
 //   node scripts/build_desks.mjs            # origins from deploy.json "public"
 //   node scripts/build_desks.mjs --local    # origins from deploy.json "local"
-import { cpSync, existsSync, mkdirSync, readFileSync, readdirSync, rmSync, writeFileSync } from "node:fs";
+import { cpSync, existsSync, mkdirSync, readFileSync, readdirSync, renameSync, rmSync, writeFileSync } from "node:fs";
 import { execFileSync } from "node:child_process";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
@@ -27,6 +27,17 @@ export function siteJs(greeting) {
     throw new Error("site.js template changed; update build_desks.mjs.");
   }
   return source;
+}
+
+/**
+ * The desk's network name. Each desk needs its own, because a caller names its partner
+ * tools after the network URL's path, and one agent cannot have two tools of one name.
+ *
+ * :param id: The desk's folder name, such as hanbit-metro.
+ * :return: The network name, such as hanbit_metro_desk.
+ */
+export function deskNetwork(id) {
+  return `${id.replaceAll("-", "_")}_desk`;
 }
 
 /**
@@ -69,7 +80,9 @@ function buildDesk(id, origins) {
     + `export const CALLERS = ${JSON.stringify(callers)};\n`);
   writeFileSync(join(out, "favicon.svg"),
     `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><rect width="32" height="32" rx="8" fill="${data.desk.accent}"/><text x="16" y="22" font-size="16" text-anchor="middle" fill="#fff" font-family="sans-serif">?</text></svg>\n`);
+  const network = deskNetwork(id);
   const values = {
+    NETWORK: network,
     DESK_NAME: data.desk.name,
     ACCENT: data.desk.accent,
     RELAY_URL: origins.relay || "https://github.com/SkyWith628/lost-relay",
@@ -78,10 +91,11 @@ function buildDesk(id, origins) {
       ? `Demo desk: ${data.desk.address}. Items are generated sample data.`
       : data.desk.address,
   };
-  for (const file of ["index.html", "lost_desk.hocon", "agent-manifest.json"]) {
+  renameSync(join(out, "lost_desk.hocon"), join(out, `${network}.hocon`));
+  for (const file of ["index.html", `${network}.hocon`, "agent-manifest.json", "links.json", "_headers"]) {
     fill(join(out, file), values);
   }
-  execFileSync("node", [join(VENDOR, "scripts", "build_network.mjs"), join(out, "lost_desk.hocon"),
+  execFileSync("node", [join(VENDOR, "scripts", "build_network.mjs"), join(out, `${network}.hocon`),
     "--manifest", join(out, "agent-manifest.json")], { stdio: "inherit" });
 }
 
