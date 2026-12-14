@@ -1,11 +1,11 @@
 {
   "public": {
-    "relay": "https://lost-relay.pages.dev",
+    "relay": "https://lost-relay.netlify.app",
     "desks": {
-      "hanbit-metro": "https://hanbit-metro-lost.pages.dev",
-      "bluebus": "https://bluebus-lost.pages.dev",
-      "daybreak-cafe": "https://daybreak-cafe-lost.pages.dev",
-      "civic-police": "https://civic-police-lost.pages.dev"
+      "hanbit-metro": "https://hanbit-metro-lost.netlify.app",
+      "bluebus": "https://bluebus-lost.netlify.app",
+      "daybreak-cafe": "https://daybreak-cafe-lost.netlify.app",
+      "civic-police": "https://civic-police-lost.netlify.app"
     }
   },
   "local": {

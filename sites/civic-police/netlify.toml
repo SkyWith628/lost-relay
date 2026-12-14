@@ -1,0 +1,8 @@
+# Netlify site "civic-police". In Netlify, set this site's base directory to sites/civic-police.
+# The build runs from the repository root and copies dist/civic-police here as the publish folder.
+[build]
+  command = "cd ../.. && node scripts/build_desks.mjs && node scripts/build_relay.mjs && rm -rf sites/civic-police/public && cp -r dist/civic-police sites/civic-police/public"
+  publish = "public"
+
+[build.environment]
+  NODE_VERSION = "22"

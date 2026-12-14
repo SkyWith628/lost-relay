@@ -1,0 +1,8 @@
+# Netlify site "hanbit-metro". In Netlify, set this site's base directory to sites/hanbit-metro.
+# The build runs from the repository root and copies dist/hanbit-metro here as the publish folder.
+[build]
+  command = "cd ../.. && node scripts/build_desks.mjs && node scripts/build_relay.mjs && rm -rf sites/hanbit-metro/public && cp -r dist/hanbit-metro sites/hanbit-metro/public"
+  publish = "public"
+
+[build.environment]
+  NODE_VERSION = "22"

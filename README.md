@@ -37,6 +37,14 @@ node --test "tests/*.test.mjs"
 
 Open http://localhost:8080, add your own model key in the chat panel, and describe what you lost.
 
+## Deploy
+
+Five Netlify sites from this one repository, each on its own origin (origins in
+`deploy.json` under `public`). For each site, import the repository in Netlify and set the
+base directory to `sites/<id>` (`relay`, `hanbit-metro`, `bluebus`, `daybreak-cafe`,
+`civic-police`). Each `sites/<id>/netlify.toml` builds everything and publishes that site's
+folder.
+
 ## Linked sites
 
 Lost Relay calls each desk's agent network at its own origin. Reads (`desk_info`,

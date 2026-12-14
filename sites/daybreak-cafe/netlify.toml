@@ -1,0 +1,8 @@
+# Netlify site "daybreak-cafe". In Netlify, set this site's base directory to sites/daybreak-cafe.
+# The build runs from the repository root and copies dist/daybreak-cafe here as the publish folder.
+[build]
+  command = "cd ../.. && node scripts/build_desks.mjs && node scripts/build_relay.mjs && rm -rf sites/daybreak-cafe/public && cp -r dist/daybreak-cafe sites/daybreak-cafe/public"
+  publish = "public"
+
+[build.environment]
+  NODE_VERSION = "22"

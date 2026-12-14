@@ -1,0 +1,8 @@
+# Netlify site "relay". In Netlify, set this site's base directory to sites/relay.
+# The build runs from the repository root and copies dist/relay here as the publish folder.
+[build]
+  command = "cd ../.. && node scripts/build_desks.mjs && node scripts/build_relay.mjs && rm -rf sites/relay/public && cp -r dist/relay sites/relay/public"
+  publish = "public"
+
+[build.environment]
+  NODE_VERSION = "22"

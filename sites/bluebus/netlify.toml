@@ -1,0 +1,8 @@
+# Netlify site "bluebus". In Netlify, set this site's base directory to sites/bluebus.
+# The build runs from the repository root and copies dist/bluebus here as the publish folder.
+[build]
+  command = "cd ../.. && node scripts/build_desks.mjs && node scripts/build_relay.mjs && rm -rf sites/bluebus/public && cp -r dist/bluebus sites/bluebus/public"
+  publish = "public"
+
+[build.environment]
+  NODE_VERSION = "22"
