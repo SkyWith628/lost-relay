@@ -31,7 +31,7 @@ export function siteFor(arg, branch) {
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
   const siteFile = join(ROOT, "sites", "relay", "SITE");
-  const fromFile = existsSync(siteFile) ? readFileSync(siteFile, "utf8").trim() : "";
+  const fromFile = existsSync(siteFile) ? readFileSync(siteFile, "utf8").split("\n")[0].trim() : "";
   const site = siteFor(process.argv[2] || fromFile, process.env.BRANCH);
   execFileSync("node", ["scripts/build_desks.mjs"], { cwd: ROOT, stdio: "inherit" });
   execFileSync("node", ["scripts/build_relay.mjs"], { cwd: ROOT, stdio: "inherit" });
